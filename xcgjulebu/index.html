@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xcg俱乐部_南京本土格斗健身社群_xcg俱乐部课程活动预约</title>
+<meta name="description" content="xcg俱乐部是南京本土格斗与健身社群，提供拳击、巴西柔术、体能训练课程与会员活动，支持免费体验课预约。">
+<meta name="keywords" content="xcg俱乐部,南京格斗健身,拳击课程,巴西柔术,体能训练,会员社群">
+<meta name="author" content="xcg俱乐部">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xcgclub.example/">
+<meta property="og:title" content="xcg俱乐部_南京本土格斗健身社群_xcg俱乐部课程活动预约">
+<meta property="og:description" content="xcg俱乐部是南京本土格斗与健身社群，提供拳击、巴西柔术、体能训练课程与会员活动，支持免费体验课预约。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsClub",
+  "name": "xcg俱乐部",
+  "alternateName": "XCG Club",
+  "url": "https://www.xcgclub.example/",
+  "description": "xcg俱乐部是南京本土格斗与健身社群，提供拳击、巴西柔术、体能训练课程与会员活动。",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "建邺区江东中路188号B座3层",
+    "addressLocality": "南京",
+    "addressRegion": "江苏",
+    "addressCountry": "CN"
+  },
+  "telephone": "+86-25-8888-6666",
+  "openingHours": "Mo-Su 07:00-22:30",
+  "foundingDate": "2016-05-18",
+  "sameAs": ["https://weibo.example/xcgclub", "https://www.douyin.example/xcgclub"]
+}
+</script>
+<style>
+:root{
+  --brand:#123a5e;
+  --brand-2:#0f6f8c;
+  --brand-3:#e8a13a;
+  --accent:#e8554e;
+  --ink:#16222e;
+  --ink-2:#3b4c5c;
+  --line:#d7e0e8;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#1c8a5a;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,58,94,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:clamp(15px,.55vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+ul{margin:0;padding:0;list-style:none;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92%);margin:0 auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99;}
+.skip:focus{left:12px;top:12px;}
+/* header */
+.header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.5px;}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;flex:none;}
+.nav-toggle{margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.9rem;}
+.nav{margin-left:auto;display:flex;gap:.15rem;flex-wrap:wrap;}
+.nav a{
+  padding:.5rem .85rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#e6f0f7;color:var(--brand);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+.btn{
+  display:inline-block;border:0;border-radius:11px;padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;text-align:center;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 6px 18px rgba(15,111,140,.3);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(15,111,140,.38);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand);border:2px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand-2);text-decoration:none;}
+.btn-accent{background:var(--brand-3);color:#2a1c00;}
+.btn-accent:hover{background:#f2b355;text-decoration:none;}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0d2c49 0%,#123a5e 45%,#0f6f8c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,161,58,.35),transparent 55%),radial-gradient(circle at 8% 92%,rgba(232,85,78,.28),transparent 50%);
+}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.9rem;}
+.hero h1{font-size:clamp(1.75rem,4.2vw,3rem);line-height:1.24;margin:0 0 1rem;letter-spacing:.5px;}
+.hero h1 span{color:var(--brand-3);}
+.hero p{color:#d5e6f2;margin:0 0 1.6rem;max-width:38rem;font-size:1.02rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;padding:.28rem .95rem;font-size:.82rem;margin-bottom:1rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem;}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.8rem;text-align:center;}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-3);line-height:1.2;}
+.hero-stats small{color:#c9dceb;font-size:.8rem;}
+.hero-card{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.24);border-radius:18px;padding:1.2rem;backdrop-filter:blur(4px);}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;}
+.hero-card p{margin:.85rem 0 0;font-size:.85rem;color:#cfe1ee;}
+/* section base */
+.section{padding:3.4rem 0;}
+.section.alt{background:#fff;}
+.sec-head{max-width:52rem;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,2rem);margin:0 0 .6rem;color:var(--brand);}
+.sec-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--brand-3);margin-top:.7rem;}
+.sec-head p{color:var(--ink-2);margin:0;}
+/* grid cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d3e4;}
+.card h3{font-size:1.08rem;margin:.2rem 0 .55rem;color:var(--brand);}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.card .ico{width:44px;height:44px;border-radius:12px;background:#e9f2f8;display:grid;place-items:center;font-size:1.2rem;margin-bottom:.7rem;}
+.course{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.course img{aspect-ratio:16/10;object-fit:cover;}
+.course .body{padding:1.1rem 1.2rem 1.3rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.75rem;}
+.tag{background:#eaf3f8;color:var(--brand-2);border-radius:999px;padding:.14rem .62rem;font-size:.76rem;font-weight:600;}
+.course-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.84rem;color:var(--ink-2);}
+/* schedule table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.92rem;}
+caption{text-align:left;padding:1rem 1.1rem .3rem;color:var(--ink-2);font-size:.88rem;}
+th,td{padding:.78rem 1rem;border-bottom:1px solid var(--line);text-align:left;}
+th{background:#eef4f9;color:var(--brand);font-weight:700;white-space:nowrap;}
+tr:last-child td{border-bottom:0;}
+tbody tr:hover{background:#f7fbfd;}
+.pill{display:inline-block;border-radius:999px;padding:.1rem .6rem;font-size:.76rem;font-weight:700;}
+.pill-ok{background:#e2f4ea;color:var(--ok);}
+.pill-warn{background:#fdf0dc;color:#9a6410;}
+.pill-full{background:#fbe6e5;color:#a8322c;}
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{display:flex;flex:1 1 260px;gap:.5rem;}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(15,111,140,.15);}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.86rem;color:var(--ink-2);font-weight:600;transition:.18s;}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty{display:none;text-align:center;color:var(--ink-2);padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+.empty.show{display:block;}
+/* news list */
+.news{display:grid;gap:1rem;}
+.news-item{display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:box-shadow .2s,border-color .2s;}
+.news-item:hover{box-shadow:var(--shadow);border-color:#b9d3e4;}
+.news-date{background:#eef4f9;border-radius:10px;padding:.5rem .8rem;text-align:center;color:var(--brand);font-weight:700;line-height:1.3;height:fit-content;}
+.news-date small{display:block;font-size:.7rem;font-weight:600;color:var(--ink-2);}
+.news-item h3{margin:.1rem 0 .4rem;font-size:1.03rem;color:var(--brand);}
+.news-item p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.news-actions{display:flex;gap:.6rem;margin-top:.7rem;flex-wrap:wrap;}
+.mini{background:#f2f7fb;border:1px solid var(--line);border-radius:9px;padding:.32rem .7rem;font-size:.82rem;color:var(--ink-2);font-weight:600;transition:.18s;}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini.liked{background:#fbe6e5;border-color:#f0b9b6;color:#b3362f;}
+.mini.saved{background:#fdf2dd;border-color:#eccb8c;color:#8a5d06;}
+.panel{display:none;border-top:1px dashed var(--line);margin-top:.8rem;padding-top:.8rem;color:var(--ink-2);font-size:.9rem;}
+.panel.open{display:block;}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-weight:700;color:var(--brand);display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq-q span{color:var(--brand-3);font-size:1.2rem;transition:transform .2s;}
+.faq-item.open .faq-q span{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem;}
+.faq-item.open .faq-a{display:block;}
+/* cta band */
+.cta{background:linear-gradient(120deg,#123a5e,#0f6f8c);color:#fff;border-radius:18px;padding:2.2rem 1.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.2vw,1.8rem);}
+.cta p{margin:0;color:#d5e6f2;font-size:.96rem;}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end;}
+/* footer */
+.footer{background:#0e2740;color:#c3d6e5;padding:2.6rem 0 1.2rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.6rem;}
+.footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem;}
+.footer a{color:#c3d6e5;}
+.footer a:hover{color:#fff;}
+.footer li{margin-bottom:.42rem;font-size:.9rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9fb8cc;}
+/* misc */
+.quote{background:#fff;border-left:5px solid var(--brand-3);border-radius:10px;padding:1rem 1.2rem;color:var(--ink-2);box-shadow:var(--shadow);}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;}
+.two-col img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem;}
+.stat-row div{background:#eef4f9;border-radius:12px;padding:1rem;text-align:center;}
+.stat-row b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2;}
+.stat-row small{color:var(--ink-2);font-size:.8rem;}
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#123a5e;color:#fff;
+  padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.24);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{position:fixed;inset:0;background:rgba(10,28,45,.62);display:none;place-items:center;padding:1rem;z-index:130;}
+.modal.show{display:grid;}
+.modal-box{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3);}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand);font-size:1.15rem;}
+.modal-box p{color:var(--ink-2);font-size:.93rem;margin:.3rem 0;}
+.modal-box .close-row{text-align:right;margin-top:1rem;}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(18,58,94,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-in{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0 3rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+  .cta-actions{justify-content:flex-start;}
+}
+@media (max-width:768px){
+  .nav{
+    width:100%;flex-direction:column;gap:.2rem;display:none;padding:.6rem 0 .3rem;border-top:1px solid var(--line);margin-top:.6rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;}
+  .nav-toggle{display:inline-block;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .stat-row{grid-template-columns:repeat(2,1fr);}
+  .two-col{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:1.3rem;}
+  .section{padding:2.6rem 0;}
+  .news-item{grid-template-columns:1fr;gap:.7rem;}
+  .news-date{display:flex;gap:.5rem;align-items:baseline;justify-content:flex-start;padding:.3rem .7rem;width:fit-content;}
+  .cta{padding:1.6rem 1.1rem;}
+}
+@media (min-width:769px){.nav-toggle{display:none;}}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="header">
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="xcg俱乐部首页">
+      <span class="logo-mark" aria-hidden="true">XCG</span>
+      <span>xcg俱乐部</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <a href="#about">关于俱乐部</a>
+      <a href="#courses">训练课程</a>
+      <a href="#schedule">本周课表</a>
+      <a href="#news">社群动态</a>
+      <a href="#events">活动预约</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">到访联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-in">
+      <div>
+        <span class="hero-tag">南京 · 格斗与体能 · 2016 年成立</span>
+        <h1>xcg俱乐部：让每一次<span>训练</span>都有回响</h1>
+        <p>xcg俱乐部是一支扎根本土的格斗健身社群。我们把拳击、巴西柔术、自由搏击与功能性体能训练放进同一间明亮、干净的训练厅，用分龄分级的课程体系和耐心的教练团队，陪伴从第一次出拳到第一次站上赛场的每位会员。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#events">预约免费体验课</a>
+          <a class="btn btn-ghost" href="#courses">查看课程设置</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>10</b><small>年训练社群运营经验</small></div>
+          <div><b>1200+</b><small>累计会员与体验学员</small></div>
+          <div><b>26</b><small>每周固定课程时段</small></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/xcgclub-hero/800/600" alt="xcg俱乐部训练厅内学员在教练指导下进行拳击击靶训练" loading="eager" width="800" height="600">
+        <p>xcg俱乐部主训练厅：专业拳台、软垫区与体能器械区相邻，热身到对抗一站完成。</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于 xcg俱乐部</h2>
+        <p>我们相信，格斗训练的意义不止于体能和技巧，更在于让人重新认识自己的身体节奏与情绪边界。xcg俱乐部以“安全、可持续、有反馈”为训练三原则，构建了一套适合普通上班族、学生与有运动基础人群的课程路径。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>从一间小教室到稳定的训练社群</h3>
+          <p>xcg俱乐部起步于建邺区一间不足百平方米的教室，最初只有周六晚的拳击基础班。随着会员数量增加，我们陆续引入巴西柔术地面技术、踢拳打击技术以及体能与柔韧专项，把训练内容从“单次出汗”升级为“季度进阶”。</p>
+          <p>今天的 xcg俱乐部拥有拳台区、地面铺垫区、体能器械区与独立更衣淋浴空间。每节课配主教练一名、助教一至两名，保证小班制下每名学员都能被看见、被纠正。</p>
+          <p>我们坚持记录会员的训练日志：出拳频率、心率区间、柔韧测试与对抗回合数都会被整理进个人档案，每四周复盘一次。数据不制造压力，它的作用是让进步可以被确认。</p>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/xcgclub-about/820/620" alt="xcg俱乐部地面技术区学员练习巴西柔术体位与防守动作" loading="lazy" width="820" height="620">
+          <figcaption style="font-size:.84rem;color:#3b4c5c;margin-top:.6rem">xcg俱乐部地面技术课：以安全摔倒与体位控制为起点，逐步过渡到实战。</figcaption>
+        </figure>
+      </div>
+      <div class="stat-row">
+        <div><b>3</b><small>训练分区：打击 / 地面 / 体能</small></div>
+        <div><b>8~14</b><small>常规课程单班人数上限</small></div>
+        <div><b>4</b><small>周为一次进阶复盘周期</small></div>
+        <div><b>96%</b><small>体验课学员愿意继续训练</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>训练课程体系</h2>
+        <p>课程按“技术门类 + 难度等级”双维度划分，入门班不要求任何基础，进阶班需完成基础班或接受教练体测评估。以下为 xcg俱乐部常设课程，均可单次体验或按月报名。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="courseSearch" style="position:absolute;left:-9999px">搜索课程</label>
+          <input id="courseSearch" type="search" placeholder="搜索课程名称或关键词，如：拳击、柔术、燃脂" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="课程标签筛选">
+          <button class="chip on" data-tag="全部">全部</button>
+          <button class="chip" data-tag="打击">打击</button>
+          <button class="chip" data-tag="地面">地面</button>
+          <button class="chip" data-tag="体能">体能</button>
+          <button class="chip" data-tag="入门">入门</button>
+          <button class="chip" data-tag="进阶">进阶</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="courseList">
+        <article class="card course" data-tags="打击 入门">
+          <img src="https://picsum.photos/seed/xcg-boxing/640/400" alt="xcg俱乐部拳击入门班学员进行直拳与步伐组合练习" loading="lazy" width="640" height="400">
+          <div class="body">
+            <h3>拳击入门班</h3>
+            <p>从抱架、步伐、直勾摆三拳开始，配以击靶与跳绳体能，八节课建立可持续的打击基础。适合零基础上班族与初次接触格斗的学员。</p>
+            <div class="tags"><span class="tag">打击</span><span class="tag">入门</span><span class="tag">60分钟</span></div>
+            <div class="course-meta"><span>周二 / 周四 19:30</span><strong>月卡可约</strong></div>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="地面 入门">
+          <img src="https://picsum.photos/seed/xcg-bjj/640/400" alt="xcg俱乐部巴西柔术课上学员练习骑乘位逃脱技术" loading="lazy" width="640" height="400">
+          <div class="body">
+            <h3>巴西柔术基础</h3>
+            <p>围绕防身最实用的闭锁防守、体位转换与降服控制展开，强调地面安全意识与呼吸节奏，训练强度循序渐进。</p>
+            <div class="tags"><span class="tag">地面</span><span class="tag">入门</span><span class="tag">75分钟</span></div>
+            <div class="course-meta"><span>周一 / 周三 20:00</span><strong>需道服或运动服</strong></div>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="打击 进阶">
+          <img src="https://picsum.photos/seed/xcg-kickboxing/640/400" alt="xcg俱乐部自由搏击进阶班学员进行低扫腿与格挡组合训练" loading="lazy" width="640" height="400">
+          <div class="body">
+            <h3>自由搏击进阶</h3>
+            <p>在打击基础之上加入膝撞、低扫与组合连击，配合条件实战与护具对抗，训练内容更贴近真实对抗节奏，需教练评估后参与。</p>
+            <div class="tags"><span class="tag">打击</span><span class="tag">进阶</span><span class="tag">90分钟</span></div>
+            <div class="course-meta"><span>周五 19:30 / 周日 10:00</span><strong>需自备护齿</strong></div>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="体能 入门">
+          <img src="https://picsum.photos/seed/xcg-fitness/640/400" alt="xcg俱乐部体能训练课学员在软垫区进行核心与稳定性循环训练" loading="lazy" width="640" height="400">
+          <div class="body">
+            <h3>格斗体能循环</h3>
+            <p>把壶铃摆动、药球投掷、绳梯步伐与核心稳定编成四段循环，用 45 分钟提升心肺与抗疲劳能力，是各类格斗课程的共同底座。</p>
+            <div class="tags"><span class="tag">体能</span><span class="tag">入门</span><span class="tag">45分钟</span></div>
+            <div class="course-meta"><span>周二 / 周六 12:15</span><strong>午间快课</strong></div>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="地面 进阶">
+          <img src="https://picsum.photos/seed/xcg-grappling/640/400" alt="xcg俱乐部实战回合课两名学员在垫上进行摔跤位抢把练习" loading="lazy" width="640" height="400">
+          <div class="body">
+            <h3>实战回合课</h3>
+            <p>以三分钟回合制安排站立与地面实战，教练全程巡场控制强度。学员需具备半年以上训练基础，并自备护具与护齿。</p>
+            <div class="tags"><span class="tag">地面</span><span class="tag">进阶</span><span class="tag">90分钟</span></div>
+            <div class="course-meta"><span>周六 16:00</span><strong>限 12 人</strong></div>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="体能 进阶">
+          <img src="https://picsum.photos/seed/xcg-mobility/640/400" alt="xcg俱乐部柔韧与恢复课学员使用泡沫轴放松髋部与肩背肌群" loading="lazy" width="640" height="400">
+          <div class="body">
+            <h3>柔韧与恢复</h3>
+            <p>通过泡沫轴滚压、主动拉伸与呼吸训练缓解高强度训练后的紧张，改善髋肩活动度，降低格斗训练中的代偿损伤风险。</p>
+            <div class="tags"><span class="tag">体能</span><span class="tag">进阶</span><span class="tag">50分钟</span></div>
+            <div class="course-meta"><span>周日 17:00</span><strong>会员免费</strong></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState">没有找到匹配的课程，试试更短的关键词，或切换上方标签查看全部课程。</p>
+    </div>
+  </section>
+
+  <section class="section" id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>本周课程与场地安排</h2>
+        <p>课表每周一更新，遇节假日或赛事周会提前三天在会员群公示。满额课程可登记候补，临时退出请提前四小时在小程序取消，把名额留给等候的伙伴。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>xcg俱乐部 2026 年 12 月第 1 周常规课表（部分展示）</caption>
+          <thead>
+            <tr>
+              <th scope="col">日期</th>
+              <th scope="col">时间</th>
+              <th scope="col">课程</th>
+              <th scope="col">教练</th>
+              <th scope="col">场地</th>
+              <th scope="col">名额状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>周一</td><td>20:00</td><td>巴西柔术基础</td><td>陈教练</td><td>地面垫区</td><td><span class="pill pill-ok">可预约</span></td>
+            </tr>
+            <tr>
+              <td>周二</td><td>12:15</td><td>格斗体能循环</td><td>林教练</td><td>体能区</td><td><span class="pill pill-warn">余 3 位</span></td>
+            </tr>
+            <tr>
+              <td>周二</td><td>19:30</td><td>拳击入门班</td><td>周教练</td><td>拳台区</td><td><span class="pill pill-ok">可预约</span></td>
+            </tr>
+            <tr>
+              <td>周三</td><td>20:00</td><td>巴西柔术基础</td><td>陈教练</td><td>地面垫区</td><td><span class="pill pill-full">已满员</span></td>
+            </tr>
+            <tr>
+              <td>周四</td><td>19:30</td><td>拳击入门班</td><td>周教练</td><td>拳台区</td><td><span class="pill pill-ok">可预约</span></td>
+            </tr>
+            <tr>
+              <td>周五</td><td>19:30</td><td>自由搏击进阶</td><td>周教练</td><td>拳台区</td><td><span class="pill pill-warn">余 2 位</span></td>
+            </tr>
+            <tr>
+              <td>周六</td><td>16:00</td><td>实战回合课</td><td>全体教练</td><td>拳台 + 垫区</td><td><span class="pill pill-warn">余 5 位</span></td>
+            </tr>
+            <tr>
+              <td>周日</td><td>10:00</td><td>自由搏击进阶</td><td>周教练</td><td>拳台区</td><td><span class="pill pill-ok">可预约</span></td>
+            </tr>
+            <tr>
+              <td>周日</td><td>17:00</td><td>柔韧与恢复</td><td>林教练</td><td>垫区</td><td><span class="pill pill-ok">会员免费</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>社群动态与训练观察</h2>
+        <p>xcg俱乐部每周整理会员训练数据与活动记录，这些文字既是社群记忆，也是新伙伴了解训练节奏的窗口。点击标题下方按钮可展开全文，点赞与收藏会即时记录在当前页面。</p>
+      </div>
+      <div class="news" id="newsList">
+
+        <article class="news-item">
+          <div class="news-date">12<small>2 月</small></div>
+          <div>
+            <h3><a href="#news" data-title="xcg俱乐部冬季拳击体验周顺利收官">xcg俱乐部冬季拳击体验周顺利收官</a></h3>
+            <p>xcg俱乐部冬季体验周共开放 6 场拳击入门体验课，累计接待 74 位学员，其中 38 位在体验后直接报名月卡。多数新学员反馈，最意外的收获不是出拳力量，而是学会了在紧张时把呼吸放慢。</p>
+            <div class="news-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 点赞 <span class="num">56</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini expand" type="button" aria-expanded="false">展开全文</button>
+            </div>
+            <div class="panel">
+              <p>体验周的课程结构做了小幅调整：把原本二十分钟的热身拆成“关节活动 + 步伐小游戏 + 轻度击靶”三段，让零基础学员在进入正式动作前先找到身体的安全感。助教在每个站点同步记录学员的常见错误，主教练在课后十分钟集中讲解。</p>
+              <p>后续 xcg俱乐部将把这种三段式热身固定下来，并在冬季把午间十二点十五分的格斗体能循环课增加至每周三节，方便午休时间有限的上班族参与。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date">27<small>11 月</small></div>
+          <div>
+            <h3><a href="#news" data-title="地面技术课升级：新增防身场景演练">地面技术课升级：新增防身场景演练</a></h3>
+            <p>从十一月下旬开始，巴西柔术基础课在每四周的最后一节加入防身场景演练，模拟狭窄空间、背包被拉扯等常见情形，帮助学员把垫上的技术转化为可用的反应。</p>
+            <div class="news-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 点赞 <span class="num">41</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini expand" type="button" aria-expanded="false">展开全文</button>
+            </div>
+            <div class="panel">
+              <p>场景演练由陈教练设计，每次只练两个动作，强调“脱离优先于制服”。教练会提醒学员在演练中保持明确的停止口令，任何一方喊出“停”即刻中断。</p>
+              <p>参与演练无需额外装备，请自备干净的运动服与护齿。xcg俱乐部同时更新了地面区的清洁流程，每节课后垫面消毒两次。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date">18<small>11 月</small></div>
+          <div>
+            <h3><a href="#news" data-title="会员打卡榜：三个月坚持训练的十八位伙伴">会员打卡榜：三个月坚持训练的十八位伙伴</a></h3>
+            <p>xcg俱乐部统计了九至十一月出勤数据，有十八位会员连续三个月每周训练不少于三次。他们的共同点很有意思：训练时间固定、每次都写训练日志、并且在周末参加实战回合课。</p>
+            <div class="news-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 点赞 <span class="num">73</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini expand" type="button" aria-expanded="false">展开全文</button>
+            </div>
+            <div class="panel">
+              <p>在数据复盘中，出勤稳定性与进步幅度呈现明显正相关。教练团队据此建议新会员在入会首月先把训练频次固定在每周两次，再逐步增加内容难度，而不是一开始就追求每周四五次的高强度。</p>
+              <p>十二月 xcg俱乐部将开放会员训练日志的电子版，学员可以在课前查看自己上一次的技术要点与待改进事项。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date">05<small>11 月</small></div>
+          <div>
+            <h3><a href="#news" data-title="场馆升级：拳台区与体能器械区重新分区">场馆升级：拳台区与体能器械区重新分区</a></h3>
+            <p>xcg俱乐部完成年度场地调整，拳台区新增两块可移动护垫，体能器械区扩容约十五平方米并补充壶铃与药球配置，使打击与体能课程可以同时进行而不互相干扰。</p>
+            <div class="news-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 点赞 <span class="num">35</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini expand" type="button" aria-expanded="false">展开全文</button>
+            </div>
+            <div class="panel">
+              <p>分区调整后，工作日十九点三十分以后的两个时段可以同时容纳打击课与体能课，会员预约时段的等待时间平均缩短了约十二分钟。</p>
+              <p>淋浴间与更衣区同步更换了通风设备，训练高峰期的场内温度比调整前下降约两度，体感更为舒适。</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="events">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>活动与体验课预约</h2>
+        <p>xcg俱乐部的体验课不设门槛，只需提前一天登记。教练会根据你的运动经历安排合适的班级，第一次到访建议穿运动服、带一双室内训练鞋和一条毛巾。</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="card">
+          <div class="ico" aria-hidden="true">🥊</div>
+          <h3>免费体验课</h3>
+          <p>任选拳击入门或巴西柔术基础一节，含课前体测与课后建议，首次到访免费。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">📅</div>
+          <h3>周末公开课</h3>
+          <p>每月第二周周六上午开设主题公开课，围绕护具使用、体能恢复等实用主题展开。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">🏅</div>
+          <h3>馆内交流赛</h3>
+          <p>每季度一次，分入门组与进阶组，全程佩戴护具、教练担任裁判，重在体验而非胜负。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">🎒</div>
+          <h3>亲子体验专场</h3>
+          <p>周日午后开放的家庭体验时段，让孩子与家长一起完成协调性和反应类小游戏。</p>
+        </div>
+      </div>
+
+      <div class="quote" style="margin-top:1.6rem">
+        <p>到访提示：<strong>xcg俱乐部</strong>建邺区江东中路 188 号 B 座 3 层，地铁 2 号线出口步行约 6 分钟，楼下有临时停车位。工作日 07:00 至 22:30 全天开放，节假日另行公告。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于时间、装备和身体条件，新学员常问到的问题都在这里，点击即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没有运动基础可以来 xcg俱乐部 吗？<span aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。拳击入门班与巴西柔术基础班专门面向零基础学员，课前会有十分钟体测与关节活动评估，教练据此调整强度。首节课以动作模式和呼吸为主，不会安排高强度对抗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要准备哪些装备？第一次来要带什么？<span aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>首次体验只需运动服、室内训练鞋、毛巾与水。拳套、绑手带、护齿等装备可在馆内按次租借或购买；巴西柔术建议穿着道服或不易撕扯的长袖运动服，避免穿带拉链的衣物。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">实战课上会不会受伤？强度如何控制？<span aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>实战回合课要求佩戴护头、护齿、护裆与拳套，教练全程巡场并设定回合强度。刚进入实战的学员通常先安排轻接触的条件实战，逐步过渡到自由对抗。若出现明显不适或旧伤复发，请当场告知教练。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">课程可以请假或转让吗？月卡如何计算？<span aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>月卡自开卡日起三十天内有效，期间可预约当周任意常规课，单日最多预约两节。因出差、疾病等原因可申请一次七天内冻结，具体可到前台登记，或在小程序内提交申请。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">训练多久能看到明显变化？<span aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>以每周两次训练为例，多数人四到六周能感受到体能与反应速度的变化，八到十二周在技术动作的稳定性上会有明显进步。xcg俱乐部建议用训练日志记录自己的指标，而不是只依赖体重数字。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把第一次训练交给 xcg俱乐部</h2>
+          <p>留下你的联系方式，或直接到场馆前台登记。我们会在二十四小时内回电确认体验课时间，并提醒你当天的着装与到达路线。xcg俱乐部期待在拳台上见到你。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-accent" id="openModal" type="button">立即登记体验课</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>xcg俱乐部</h4>
+        <p style="font-size:.9rem;color:#a9c1d4;margin:0 0 .8rem">扎根本土的格斗与健身社群，用分级的课程与耐心的教练，让训练成为可持续的生活方式。</p>
+        <p style="font-size:.88rem;color:#9fb8cc;margin:0">南京建邺区江东中路 188 号 B 座 3 层</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于俱乐部</a></li>
+          <li><a href="#courses">训练课程</a></li>
+          <li><a href="#schedule">本周课表</a></li>
+          <li><a href="#news">社群动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门课程</h4>
+        <ul>
+          <li><a href="#courses">拳击入门班</a></li>
+          <li><a href="#courses">巴西柔术基础</a></li>
+          <li><a href="#courses">格斗体能循环</a></li>
+          <li><a href="#courses">柔韧与恢复</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>到访与联系</h4>
+        <ul>
+          <li>开放时间：07:00 - 22:30</li>
+          <li>咨询电话：025-8888 6666</li>
+          <li>邮箱：hello@xcgclub.example</li>
+          <li><a href="#events">预约免费体验课</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 xcg俱乐部 保留所有权利</span>
+      <span>xcg俱乐部 · 南京格斗健身 · 拳击 / 巴西柔术 / 体能训练</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">体验课登记</h3>
+    <p>请填写以下信息，xcg俱乐部工作人员将在二十四小时内与你联系确认时间。</p>
+    <p style="margin-top:.9rem"><strong>姓名：</strong><span id="modalName">—</span></p>
+    <p><strong>意向课程：</strong><span id="modalCourse">拳击入门班</span></p>
+    <p><strong>到访日期：</strong><span id="modalDate">2026年12月5日（周六）</span></p>
+    <p><strong>接待教练：</strong><span id="modalCoach">周教练</span></p>
+    <p style="margin-top:.9rem;color:#3b4c5c">请提前十分钟到达前台领取更衣柜钥匙，训练前两小时避免大量进食。</p>
+    <div class="close-row"><button class="btn btn-primary" id="closeModal" type="button">我知道了</button></div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 返回顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var links = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+
+  function onScroll(){
+    var y = window.pageYOffset;
+    toTop.classList.toggle('show', y > 480);
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.getBoundingClientRect().top <= 120) idx = i;
+    });
+    links.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 课程搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseList .course'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('courseSearch');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var matchQ = !q || text.indexOf(q) > -1;
+      var matchTag = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var show = matchQ && matchTag;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    return visible;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', function(){
+    var n = applyFilter();
+    toast(n > 0 ? ('为你找到 ' + n + ' 门相关课程') : '未找到匹配课程，请更换关键词');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 新闻：展开全文 / 点赞 / 收藏 */
+  document.querySelectorAll('#newsList .news-item').forEach(function(item){
+    var expandBtn = item.querySelector('.expand');
+    var panel = item.querySelector('.panel');
+    if(expandBtn && panel){
+      expandBtn.addEventListener('click', function(){
+        var open = panel.classList.toggle('open');
+        expandBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        expandBtn.textContent = open ? '收起全文' : '展开全文';
+      });
+    }
+
+    var likeBtn = item.querySelector('.like');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var numEl = likeBtn.querySelector('.num');
+        var cur = parseInt(numEl.textContent, 10);
+        var liked = likeBtn.classList.toggle('liked');
+        numEl.textContent = liked ? cur + 1 : cur - 1;
+        likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        likeBtn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+        toast(liked ? '感谢点赞，已记录你的喜欢' : '已取消点赞');
+      });
+    }
+
+    var saveBtn = item.querySelector('.save');
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        toast(saved ? '已收藏到我的动态，可随时回来查看' : '已取消收藏');
+      });
+    }
+
+    var titleLink = item.querySelector('h3 a');
+    if(titleLink){
+      titleLink.addEventListener('click', function(e){
+        e.preventDefault();
+        if(panel) panel.classList.add('open');
+        if(expandBtn){ expandBtn.setAttribute('aria-expanded','true'); expandBtn.textContent = '收起全文'; }
+        item.scrollIntoView({behavior:'smooth', block:'center'});
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制，欢迎分享给训练伙伴');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        toast('页面链接已复制，欢迎分享给训练伙伴');
+      }catch(err){
+        toast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var names = ['李同学','王女士','张先生','陈同学','赵女士'];
+  var courses = ['拳击入门班','巴西柔术基础','格斗体能循环','柔韧与恢复'];
+  var coaches = ['周教练','陈教练','林教练'];
+
+  openModal.addEventListener('click', function(){
+    document.getElementById('modalName').textContent = names[Math.floor(Math.random()*names.length)];
+    document.getElementById('modalCourse').textContent = courses[Math.floor(Math.random()*courses.length)];
+    document.getElementById('modalCoach').textContent = coaches[Math.floor(Math.random()*coaches.length)];
+    modal.classList.add('show');
+    closeModal.focus();
+  });
+  closeModal.addEventListener('click', function(){
+    modal.classList.remove('show');
+    toast('登记已提交，xcg俱乐部将尽快与你联系');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) modal.classList.remove('show');
+  });
+})();
+</script>
+</body>
+</html>
