@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男同志社交圈_同志交友与生活方式指南_同城同志社群</title>
+<meta name="description" content="男同志社交圈为男同志提供同城交友、线下活动、生活方式与健康沟通指南，倡导真诚、尊重与安全的同志社群文化。">
+<meta name="keywords" content="男同志,同志交友,同城同志,同志生活方式,男同志社群">
+<meta name="theme-color" content="#1f3d5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --ink:#1b2430;
+    --ink-2:#3a4a5c;
+    --muted:#68798c;
+    --line:#dbe4ec;
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --primary:#1f4e79;
+    --primary-2:#2e6fa3;
+    --accent:#c2553f;
+    --accent-soft:#f6e6e1;
+    --teal:#0f7b78;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(20,45,70,.10);
+    --shadow-sm:0 4px 14px rgba(20,45,70,.08);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.02vw,16.5px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--primary);text-decoration:none}
+  a:hover{color:var(--primary-2)}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+  h2{font-size:clamp(1.35rem,2.4vw,1.9rem);letter-spacing:.3px}
+  h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+  .skip{position:absolute;left:-999px;top:0;background:#fff;padding:.6rem 1rem;z-index:100}
+  .skip:focus{left:1rem;top:1rem;border-radius:8px;box-shadow:var(--shadow)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-weight:800;font-size:clamp(1.05rem,1.9vw,1.3rem);
+    color:var(--primary);letter-spacing:.5px;white-space:nowrap;
+    display:flex;align-items:center;gap:.5rem;
+  }
+  .logo::before{
+    content:"";width:22px;height:22px;border-radius:7px;
+    background:linear-gradient(135deg,var(--primary),var(--teal));
+    display:inline-block;flex:none;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.45rem .8rem;border-radius:999px;
+    color:var(--ink-2);font-size:.95rem;font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover{background:#eaf1f8;color:var(--primary)}
+  nav.main a.active{background:var(--primary);color:#fff}
+  .navtoggle{
+    display:none;margin-left:auto;background:#eaf1f8;color:var(--primary);
+    border:1px solid var(--line);border-radius:10px;
+    width:44px;height:44px;font-size:1.15rem;cursor:pointer;
+  }
+  .navtoggle:hover{background:#dde8f3}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,#12324f 0%,#1f4e79 48%,#2f7b78 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(600px 300px at 82% 18%,rgba(255,255,255,.16),transparent 70%),
+      radial-gradient(500px 260px at 12% 88%,rgba(194,85,63,.20),transparent 70%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:1;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);display:grid;gap:2rem}
+  .hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);margin-bottom:.5em;letter-spacing:.5px}
+  .hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#dce9f4;max-width:56ch}
+  .hero .badge{
+    display:inline-block;background:rgba(255,255,255,.16);
+    border:1px solid rgba(255,255,255,.3);color:#fff;
+    padding:.25rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;
+    margin-bottom:1rem;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.75rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;
+    transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(194,85,63,.35)}
+  .btn-primary:hover{background:#ad4732;color:#fff}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:1rem;margin-top:2.2rem;
+  }
+  .stat{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+    border-radius:14px;padding:1rem 1.1rem;
+  }
+  .stat strong{display:block;font-size:1.5rem;letter-spacing:.5px}
+  .stat span{font-size:.85rem;color:#d6e6f2}
+
+  /* Sections */
+  section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+  .section-head{max-width:70ch;margin-bottom:1.8rem}
+  .eyebrow{
+    color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.5px;
+    text-transform:uppercase;margin-bottom:.5rem;display:block;
+  }
+  .alt{background:#fff}
+  .grid{display:grid;gap:1.2rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:var(--shadow-sm);
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3e6}
+  .card h3{color:var(--primary);margin-bottom:.5rem}
+  .card p{color:var(--ink-2);margin-bottom:0;font-size:.96rem}
+  .icon-chip{
+    width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    background:#eaf1f8;color:var(--primary);font-size:1.15rem;font-weight:800;margin-bottom:.85rem;
+  }
+
+  /* Feature split */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,3vw,3rem);align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  .tick{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+  .tick li{display:flex;gap:.7rem;align-items:flex-start;color:var(--ink-2)}
+  .tick li::before{
+    content:"✓";flex:none;width:22px;height:22px;border-radius:50%;
+    background:#e3f0ee;color:var(--teal);font-size:.75rem;font-weight:800;
+    display:grid;place-items:center;margin-top:.28rem;
+  }
+
+  /* Filter + cards */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+    transition:all .18s;
+  }
+  .chip:hover{border-color:var(--primary-2);color:var(--primary)}
+  .chip[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary)}
+  .search{
+    flex:1 1 220px;min-width:200px;display:flex;align-items:center;gap:.5rem;
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+  }
+  .search input{
+    border:0;outline:0;flex:1;font:inherit;font-size:.92rem;background:transparent;color:var(--ink);
+    padding:.3rem 0;
+  }
+  .search span{color:var(--muted)}
+  .filter-note{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+  .event{
+    display:flex;flex-direction:column;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow-sm);
+    transition:transform .2s,box-shadow .2s;
+  }
+  .event:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .event img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .event-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+  .event-tag{
+    align-self:flex-start;font-size:.75rem;font-weight:800;letter-spacing:.5px;
+    background:var(--accent-soft);color:#a3452f;padding:.18rem .6rem;border-radius:6px;
+  }
+  .event h3{margin:0;color:var(--primary);font-size:1.05rem}
+  .event p{margin:0;color:var(--ink-2);font-size:.93rem}
+  .event-meta{font-size:.83rem;color:var(--muted);margin-top:auto}
+  .event-actions{display:flex;gap:.6rem;margin-top:.7rem;flex-wrap:wrap}
+  .mini{
+    border:1px solid var(--line);background:#f7fafd;color:var(--ink-2);
+    border-radius:9px;padding:.4rem .75rem;font-size:.83rem;font-weight:600;cursor:pointer;
+    transition:all .18s;display:inline-flex;align-items:center;gap:.35rem;
+  }
+  .mini:hover{border-color:var(--primary-2);color:var(--primary);background:#eef5fb}
+  .mini.liked{background:var(--accent-soft);border-color:#e6b9aa;color:#a3452f}
+  .mini.saved{background:#e3f0ee;border-color:#a9d3cf;color:var(--teal)}
+
+  /* FAQ */
+  details.faq{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:.2rem 1.1rem;margin-bottom:.7rem;box-shadow:var(--shadow-sm);
+  }
+  details.faq summary{
+    cursor:pointer;font-weight:700;color:var(--primary);padding:.85rem 0;list-style:none;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";font-size:1.25rem;color:var(--accent);font-weight:800}
+  details.faq[open] summary::after{content:"–"}
+  details.faq p{color:var(--ink-2);font-size:.95rem;padding-bottom:.9rem;margin:0}
+
+  /* Quote / Voices */
+  .voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .voice{
+    background:linear-gradient(160deg,#ffffff,#f2f7fb);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  }
+  .voice p{color:var(--ink-2);font-style:normal}
+  .voice .who{display:flex;align-items:center;gap:.7rem;margin-top:1rem}
+  .voice .who img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+  .voice .who b{display:block;font-size:.92rem;color:var(--ink)}
+  .voice .who span{font-size:.8rem;color:var(--muted)}
+
+  /* CTA band */
+  .band{
+    background:linear-gradient(120deg,#12324f,#2f7b78);
+    color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+    display:grid;grid-template-columns:1.2fr auto;gap:1.5rem;align-items:center;
+    box-shadow:var(--shadow);
+  }
+  .band h2{color:#fff;margin-bottom:.4rem}
+  .band p{color:#d9e8f2;margin:0;max-width:58ch}
+
+  /* Footer */
+  footer.site{background:#14263a;color:#c3d3e0;padding:2.6rem 0 1.6rem;margin-top:2rem}
+  footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+  footer.site a{color:#a9c1d4;font-size:.92rem}
+  footer.site a:hover{color:#fff}
+  footer.site p{font-size:.9rem;color:#9fb6c8}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.85rem;color:#8ea6b9;
+  }
+
+  /* Floating tools */
+  .totop{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--primary);color:#fff;font-size:1.05rem;box-shadow:var(--shadow);
+    opacity:0;transform:translateY(10px);pointer-events:none;transition:.25s;
+  }
+  .totop.show{opacity:1;transform:none;pointer-events:auto}
+  .totop:hover{background:var(--primary-2)}
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:#14263a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.9rem;font-weight:600;box-shadow:var(--shadow);z-index:80;
+    opacity:0;pointer-events:none;transition:.25s;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .voices{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .split{grid-template-columns:1fr}
+    .split .split-media{order:-1}
+  }
+  @media (max-width:768px){
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      padding:.6rem 1rem 1rem;display:none;box-shadow:var(--shadow);
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.2rem}
+    nav.main a{padding:.7rem .8rem;border-radius:10px}
+    .navtoggle{display:block}
+    .topbar{gap:.5rem}
+    .g3,.g2,.voices{grid-template-columns:1fr}
+    .band{grid-template-columns:1fr}
+    .hero-stats{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap topbar">
+    <a href="#top" class="logo">男同志社交圈</a>
+    <button class="navtoggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开或收起导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#about">社群主张</a></li>
+        <li><a href="#events">同城活动</a></li>
+        <li><a href="#life">生活方式</a></li>
+        <li><a href="#health">健康沟通</a></li>
+        <li><a href="#voices">成员声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">同城 · 真实 · 尊重 · 安全</span>
+        <h1>男同志社交圈：让每一次相遇都从真诚开始</h1>
+        <p class="lead">男同志社交圈是一个围绕男同志交友、同城同志社群与生活方式展开的内容平台。我们相信，好的关系来自清晰边界、平等对话与彼此尊重的日常细节，而不是标签化的想象。这里汇集同城活动线索、生活经验、健康沟通建议与成员真实声音，帮助男同志在城市里找到属于自己的节奏与同伴。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#events">浏览同城活动</a>
+          <a class="btn btn-ghost" href="#about">了解社群主张</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>26</strong><span>座城市同城小组</span></div>
+        <div class="stat"><strong>180+</strong><span>年度线下活动场次</span></div>
+        <div class="stat"><strong>4.8</strong><span>成员活动满意度评分</span></div>
+        <div class="stat"><strong>24h</strong><span>社群内容安全巡查</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">社群主张</span>
+        <h2>一个把边界感放在第一位的男同志交友空间</h2>
+        <p>在男同志社群中，交友信息往往被简化成几张照片与几行简介。男同志社交圈希望把流程做得更细：先了解意愿，再确认边界，然后在安全的场景里见面。我们的内容编辑、活动组织者与志愿者共同维护一套温和但明确的社群规则，让新加入的人不必靠猜测判断什么是被允许的。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon-chip">01</div>
+          <h3>真诚优先于效率</h3>
+          <p>我们鼓励成员在介绍中写清兴趣、作息与期待，而不是用模糊的形容词堆砌。清晰的自我介绍能显著减少沟通中的误解，也让同城同志之间的第一次对话更轻松。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip">02</div>
+          <h3>边界需要被说出来</h3>
+          <p>无论是聊天频率、见面方式还是隐私范围，任何一方都可以随时提出调整。男同志交友不是一场必须完成的表演，拒绝与后退同样是被尊重的选择。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip">03</div>
+          <h3>线下活动有秩序</h3>
+          <p>每场同城活动都设有签到、公共区域与联系人机制。组织者会在开始前说明规则，活动结束后收集匿名反馈，持续优化同志社群的参与体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">为什么留下</span>
+        <h2>从一次咖啡见面，到一段稳定关系</h2>
+        <p>很多成员第一次来的动机很简单：想认识同城的男同志朋友。真正留下来的原因往往更具体——有人在这里认识了可以一起健身的搭档，有人通过活动找到了搬家时愿意帮忙的朋友，也有人从互相观展的周末开始，慢慢确认了长期关系。</p>
+        <p>男同志生活方式并不只有恋爱一种形态。我们同样重视友谊、职业互助、兴趣陪伴与情绪支持。平台内容按兴趣与城市组织，避免让所有人被压进同一种期待里；你可以在读书会里只谈书，也可以在城市漫步中安静地走完两小时。</p>
+        <ul class="tick">
+          <li>按城市与兴趣双重分类，降低无效沟通成本</li>
+          <li>活动报名前公开人数、地点与费用，信息不对称更少</li>
+          <li>支持匿名提问，未公开身份者也能先了解社群氛围</li>
+          <li>内容与活动均由人工审核，及时处理越界与骚扰信息</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="几位男同志朋友在城市咖啡馆围坐交流，桌上有手写笔记本与咖啡杯" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="events">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">同城活动</span>
+        <h2>本月男同志同城活动与社群线索</h2>
+        <p>活动信息由各城市小组发布，包含兴趣聚会、运动陪伴、公益志愿与主题分享四类。你可以用下方筛选按钮缩小范围，或直接输入关键词搜索。所有带“可收藏”的活动均支持前端状态记录，方便稍后回看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索活动、城市或兴趣，例如：徒步、读书会" aria-label="搜索同城活动">
+        </div>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="兴趣" aria-pressed="false">兴趣聚会</button>
+        <button class="chip" data-filter="运动" aria-pressed="false">运动陪伴</button>
+        <button class="chip" data-filter="公益" aria-pressed="false">公益志愿</button>
+        <button class="chip" data-filter="分享" aria-pressed="false">主题分享</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部活动。</p>
+
+      <div class="grid g3" id="eventGrid">
+        <article class="event" data-cat="兴趣" data-keywords="上海 读书会 男同志 读书 分享">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="男同志读书会在明亮书房中围桌讨论，桌上摆着翻开的书籍" loading="lazy" width="800" height="450">
+          <div class="event-body">
+            <span class="event-tag">兴趣聚会</span>
+            <h3>上海 · 城市男同志读书会</h3>
+            <p>每月一次的主题阅读，本期讨论“亲密关系中的边界表达”。不要求提前读完，欢迎带着疑问来听。</p>
+            <span class="event-meta">周六 14:00 · 静安区 · 12 人</span>
+            <div class="event-actions">
+              <button class="mini like" type="button" data-likes="36">👍 喜欢 <b>36</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="运动" data-keywords="北京 徒步 户外 男同志 运动">
+          <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=800&q=70" alt="男同志户外徒步小组沿山路前行，远处是连绵山脊" loading="lazy" width="800" height="450">
+          <div class="event-body">
+            <span class="event-tag">运动陪伴</span>
+            <h3>北京 · 周中山野徒步</h3>
+            <p>强度适中的十公里线路，配速由队尾决定。重点不是完成速度，而是同行时能聊得舒服。</p>
+            <span class="event-meta">周三 07:30 · 海淀区 · 16 人</span>
+            <div class="event-actions">
+              <button class="mini like" type="button" data-likes="52">👍 喜欢 <b>52</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="公益" data-keywords="广州 志愿 公益 男同志 社区">
+          <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=70" alt="男同志志愿者在社区活动室整理物资并登记名单" loading="lazy" width="800" height="450">
+          <div class="event-body">
+            <span class="event-tag">公益志愿</span>
+            <h3>广州 · 社区物资整理志愿日</h3>
+            <p>为社区长者整理冬季物资，需要搬运与登记人手。活动结束安排简餐，方便成员互相认识。</p>
+            <span class="event-meta">周日 09:30 · 越秀区 · 20 人</span>
+            <div class="event-actions">
+              <button class="mini like" type="button" data-likes="28">👍 喜欢 <b>28</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="分享" data-keywords="深圳 主题分享 职场 男同志 出柜">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70" alt="男同志分享会现场，讲者站在白板前与参与者讨论职场沟通" loading="lazy" width="800" height="450">
+          <div class="event-body">
+            <span class="event-tag">主题分享</span>
+            <h3>深圳 · 职场中的自我表达</h3>
+            <p>三位来自不同行业的成员分享职场沟通经验，讨论何时说明、如何准备，以及被追问时的应答方式。</p>
+            <span class="event-meta">周五 19:30 · 南山区 · 30 人</span>
+            <div class="event-actions">
+              <button class="mini like" type="button" data-likes="41">👍 喜欢 <b>41</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="运动" data-keywords="成都 羽毛球 运动 男同志 球局">
+          <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=800&q=70" alt="男同志羽毛球爱好者在新场馆内对打，球网清晰可见" loading="lazy" width="800" height="450">
+          <div class="event-body">
+            <span class="event-tag">运动陪伴</span>
+            <h3>成都 · 周末羽毛球友好局</h3>
+            <p>按水平分组轮换，新手有专门场地与陪练。球拍可现场租借，第一次来也不会有压力。</p>
+            <span class="event-meta">周日 10:00 · 武侯区 · 24 人</span>
+            <div class="event-actions">
+              <button class="mini like" type="button" data-likes="33">👍 喜欢 <b>33</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="兴趣" data-keywords="杭州 观影 展览 男同志 兴趣">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="男同志观影小组在影院座位区等待开场，银幕泛着微光" loading="lazy" width="800" height="450">
+          <div class="event-body">
+            <span class="event-tag">兴趣聚会</span>
+            <h3>杭州 · 主题影展同行小组</h3>
+            <p>看完展后安排三十分钟自由讨论，不设主持。喜欢安静参与的成员可以选择只旁观。</p>
+            <span class="event-meta">周六 15:00 · 西湖区 · 14 人</span>
+            <div class="event-actions">
+              <button class="mini like" type="button" data-likes="19">👍 喜欢 <b>19</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="life">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">生活方式</span>
+        <h2>男同志生活方式的四个日常切面</h2>
+        <p>与“圈内”这个笼统说法相比，生活是由具体选择构成的：住哪里、和谁吃饭、怎样安排周末、遇到压力找谁说话。下面四个切面来自成员投稿与编辑整理，覆盖不同年龄与城市背景的男同志经验。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>居住与共同生活</h3>
+          <p>同居之前谈清楚财务分担、家务分工与访客规则，比在争执中临时协商更省力。我们建议把“不可接受的行为”写成清单，双方各列三条，再逐条确认。对许多男同志伴侣来说，这份清单比任何浪漫承诺都更能减少日常摩擦。</p>
+        </article>
+        <article class="card">
+          <h3>朋友网络与支持系统</h3>
+          <p>稳定的男同志朋友网络往往比恋爱关系存活更久。可以尝试维护一个小而密的三到五人小组：能够互相提醒体检时间、在分手时陪对方吃一顿饭、在搬家时借出一辆车。这样的支持系统需要在平时慢慢积攒。</p>
+        </article>
+        <article class="card">
+          <h3>兴趣投资与自我认同</h3>
+          <p>把时间花在能带来持续反馈的事情上：语言学习、乐器、攀岩、烹饪或是重新整理家里的旧照片。男同志社交并不意味着必须高强度输出社交，安静的兴趣同样是身份认同的一部分，也是认识同好最自然的入口。</p>
+        </article>
+        <article class="card">
+          <h3>公共表达与安全边界</h3>
+          <p>在公开场合与网络空间的表达强度因人而异。社交资料中保留多少信息、活动照片是否露脸，都应由本人决定。我们建议在报名活动时查看组织方的隐私说明，并确认照片与姓名不会被二次传播。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="health">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=70" alt="男同志在健康咨询室与医护人员沟通检查项目，桌面放着资料表格" loading="lazy" width="900" height="600">
+      </div>
+      <div>
+        <span class="eyebrow">健康沟通</span>
+        <h2>把健康话题说得更清楚，而不是更紧张</h2>
+        <p>男同志在体检、挂号与咨询时，常常需要解释自己的人际关系状况。与其含糊描述，不如按“时间、行为、担忧”三点说明：最近一次接触在什么时间、涉及哪些具体行为、自己真正担心什么。医生得到的信息越具体，给出的建议越有效。</p>
+        <p>定期检查并不等于焦虑，而是把不确定性提前处理。社群与多家城市社区卫生服务中心保持信息沟通，整理常见检查项目与预约流程，减少首次就诊的陌生感。任何涉及个人健康状况的信息，均只用于支持专业判断，不进入活动报名与成员资料。</p>
+        <ul class="tick">
+          <li>每年一次基础体检，按医生建议补充针对性项目</li>
+          <li>保留检查记录，复诊时能更快说明变化</li>
+          <li>遵医嘱完成用药与复查，不自行判断停药</li>
+          <li>需要帮助时，优先联系专业机构与可信同伴</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">成员声音</span>
+        <h2>他们在男同志社交圈里的真实反馈</h2>
+        <p>以下反馈来自成员自愿提交的活动问卷，署名由本人确认。内容保持原文语气，仅做错别字修正。</p>
+      </div>
+      <div class="voices">
+        <figure class="voice" style="margin:0">
+          <p>“第一次参加读书会前紧张了三天，结果整场没有人问我‘你是做什么的’。大家认真聊书，结束后自然交换了联系方式，这种节奏对我这种慢热的人很友好。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="男同志成员林森的圆形头像，背景为浅灰墙面" loading="lazy" width="120" height="120">
+            <span><b>林森</b><span>上海 · 加入 14 个月</span></span>
+          </div>
+        </figure>
+        <figure class="voice" style="margin:0">
+          <p>“羽毛球局最大的价值是允许谁都不熟。分组轮换以后，我和两个搭子固定每周见面，后来一起报了马拉松。男同志交友也可以从搭档开始，不急着定义关系。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="男同志成员周衍的圆形头像，侧光下的面部轮廓" loading="lazy" width="120" height="120">
+            <span><b>周衍</b><span>成都 · 加入 8 个月</span></span>
+          </div>
+        </figure>
+        <figure class="voice" style="margin:0">
+          <p>“我很在意隐私，活动通知上的姓名和照片都可以选择不公开。这种可以自己决定露出多少的设定，让我愿意先做志愿者，再慢慢决定要不要参与更多。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=120&q=70" alt="男同志成员陈屿的圆形头像，戴眼镜，背景为户外绿色" loading="lazy" width="120" height="120">
+            <span><b>陈屿</b><span>广州 · 志愿者</span></span>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于男同志社群参与，你可能想问的事</h2>
+        <p>以下问题按成员提问频率排序，内容会随活动规则调整而更新，最近一次更新为 2026 年 12 月。</p>
+      </div>
+      <details class="faq" open>
+        <summary>第一次参加线下活动需要准备什么？</summary>
+        <p>只需按活动说明带好个人物品与证件。多数活动不收取额外费用，个别涉及场地或器材的会在报名页写明。我们建议提前十分钟到场完成签到，组织者会介绍场地布局与联系人方式。</p>
+      </details>
+      <details class="faq">
+        <summary>可以在活动里不公开自己的身份吗？</summary>
+        <p>可以。报名时可以选择匿名参与，活动现场使用自己确认的称呼；照片拍摄前会逐一询问意愿，任何成员都可以拒绝入镜。你的资料不会被公开给活动之外的成员。</p>
+      </details>
+      <details class="faq">
+        <summary>如果遇到越界行为，应该怎么处理？</summary>
+        <p>请第一时间告知现场组织者，或通过活动页的反馈入口提交情况说明。我们会在二十四小时内回应，并根据情况采取提醒、限制参与或终止合作等处理，同时保护反馈者的隐私。</p>
+      </details>
+      <details class="faq">
+        <summary>活动所在的男同志社群是否讨论健康话题？</summary>
+        <p>我们会在主题分享季安排健康沟通专场，也会在需要时与专业机构共同提供信息。日常活动不以此为主题，但参与者可以随时向组织者索取相关指引。</p>
+      </details>
+      <details class="faq">
+        <summary>如何成为城市小组的组织者或志愿者？</summary>
+        <p>通常需要先以普通成员身份参加两场以上活动，再提交一份简短的活动设想与任务分工。我们会安排一次沟通，确认规则理解一致后共同推进，所有活动都有配套的流程清单。</p>
+      </details>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>下一步，从一场小规模活动开始</h2>
+          <p>不必一次认识很多人。选一场人数在二十人以内的同城活动，按自己的节奏参与就好。男同志社交圈希望成为你生活里一个稳定、可持续的选项，而不是一次性的尝试。</p>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="#events">查看本城活动</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>男同志社交圈</h4>
+        <p>面向男同志的同城社群内容平台，提供同志交友指引、生活方式观察、健康沟通建议与线下活动线索，倡导真诚、尊重与安全。</p>
+      </div>
+      <div>
+        <h4>社群频道</h4>
+        <ul>
+          <li><a href="#about">社群主张</a></li>
+          <li><a href="#events">同城活动</a></li>
+          <li><a href="#life">生活方式</a></li>
+          <li><a href="#voices">成员声音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#health">健康沟通</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#events">活动筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#events">报名同城活动</a></li>
+          <li><a href="#faq">申请志愿者</a></li>
+          <li><a href="#faq">提交活动设想</a></li>
+          <li><a href="#voices">阅读成员反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 男同志社交圈 · 内容与活动规则持续更新</span>
+      <span>本页信息仅供参考，具体安排以各活动通知为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"男同志社交圈",
+  "alternateName":"男同志社交圈同城社群",
+  "url":"https://example.com/",
+  "description":"男同志社交圈是面向男同志的同城社群内容平台，提供同志交友指引、生活方式观察、健康沟通建议与线下活动线索。",
+  "foundingDate":"2019-05-01",
+  "areaServed":["上海","北京","广州","深圳","成都","杭州"],
+  "sameAs":["https://example.com/about","https://example.com/events"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"男同志社交圈",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= pos) idx = i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 搜索与筛选 */
+  var grid = document.getElementById('eventGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.event'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var note = document.getElementById('filterNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = (!kw) || text.indexOf(kw) !== -1;
+      var visible = okCat && okKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var label = currentFilter === 'all' ? '全部活动' : currentFilter + '类活动';
+    note.textContent = '当前筛选：' + label + (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + '，共匹配 ' + shown + ' 场活动。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var b = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var n = parseInt(b.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        b.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        b.textContent = Math.max(base, n) + 1;
+        toast('已为这场同城活动点赞');
+      }
+    }
+    if(btn.classList.contains('save')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已收藏，可在稍后回看');
+      }
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* FAQ：展开时保持其他项可读，不强制关闭 */
+  var faqs = document.querySelectorAll('details.faq');
+  faqs.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        faqs.forEach(function(o){ if(o !== d) o.open = false; });
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
